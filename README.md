@@ -11,6 +11,7 @@ Technical Writer with 5+ years of experience creating software documentation inc
 - Developer Documentation
 - Docs-as-Code
 - Release Notes
+- DB Guides
 - Knowledge Base Management
 - Information Architecture
 - Markdown
@@ -30,10 +31,10 @@ Technical Writer with 5+ years of experience creating software documentation inc
 
 ### Connect With Me
 
-LinkedIn: <your-linkedin-profile>
+LinkedIn: https://www.linkedin.com/in/shubham-chakre/
 
-Email: <your-email>
+Email: shubhamshivrekha@gmail.com
 
-Location: Pune | Mumbai
+Location: Pune | Mumbai | Hydrabad
 
 ---
