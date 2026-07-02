@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Shubham Chakre 👋
 
-<!--
-**shubhamchakre/ShubhamChakre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Technical Writer | Docs-as-Code Advocate | Software Documentation Specialist
 
-Here are some ideas to get you started:
+Technical Writer with 5+ years of experience creating software documentation including User Guides, Administrator Guides, API Documentation, Developer Documentation, Release Notes, Installation & Configuration Guides, and Knowledge Base Articles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Expertise
+
+- Technical Documentation
+- API Documentation
+- Developer Documentation
+- Docs-as-Code
+- Release Notes
+- Knowledge Base Management
+- Information Architecture
+- Markdown
+- Git & GitHub
+
+### Documentation Portfolio
+
+📘 User Documentation
+
+📗 API Documentation
+
+📙 Release Notes
+
+📕 Installation Guides
+
+📓 Knowledge Base Articles
+
+### Connect With Me
+
+LinkedIn: <your-linkedin-profile>
+
+Email: <your-email>
+
+Location: Pune | Mumbai
+
+---
